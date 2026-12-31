@@ -25,8 +25,6 @@ put it on a display.
 
 - Unpacking and packing without changes gives an identical file for the three projects tried: two
   for the Elegoo Neptune 4 (TJC4827X243) and one older Nextion project.
-- TJC editor 1.68.3 opens packed files and shows replaced pictures without transparency.
-- Not confirmed in the editor yet: replaced transparent pictures, and edited pages and code.
 - Not confirmed on a real display yet.
 
 ## Installation
@@ -113,22 +111,6 @@ hmi-patcher check screen_new.HMI
 | `... is damaged: ...` | Do not use this file. Start again from the original HMI |
 | `page ... uses something this tool does not understand` | Nothing is wrong with your file. Please open an issue with the editor version and display model |
 | `Permission denied` | The file is open in the TJC editor. Close it there first |
-
-## Development
-
-The code has no dependencies. Run the tests with `python -m unittest`. They use a small artificial
-project; to also test real ones, set `HMI_PATCHER_TEST_FILES` to their paths first (separated by
-`;` on Windows, `:` elsewhere).
-
-| File | Purpose |
-| --- | --- |
-| `hmi_patcher/hmi_file.py` | The binary format: directory, pages, checksums |
-| `hmi_patcher/page_text.py` | Pages to text and back |
-| `hmi_patcher/picture.py` | PNG files and picture entries |
-| `hmi_patcher/cli.py` | The commands |
-| [docs/hmi-format.md](docs/hmi-format.md) | What is known about the HMI format |
-
-Please do not add vendor `.HMI` or `.tft` files to this repository.
 
 ## Credits and license
 
