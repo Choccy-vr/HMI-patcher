@@ -20,12 +20,7 @@ Text t1  // id 5
 
 ## Status
 
-This is an early version. Keep your original files, and check the result in the editor before you
-put it on a display.
-
-- Unpacking and packing without changes gives an identical file for the three projects tried: two
-  for the Elegoo Neptune 4 (TJC4827X243) and one older Nextion project.
-- Not confirmed on a real display yet.
+This is an early version. Keep your original files.
 
 ## Installation
 
